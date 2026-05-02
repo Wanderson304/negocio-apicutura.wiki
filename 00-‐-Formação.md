@@ -9,3 +9,4 @@
 
 [TUDO QUE VOCÊ PRECISA SABER PARA GANHAR DINHEIRO COM ABELHAS💰](https://www.youtube.com/watch?v=8k0mu88v5FY&t=728s) <br>
 [Como Produzir Enxames Em Núcleos](https://www.youtube.com/watch?v=gU7IxUESV0A&list=PLfvnMmActJW6gyGCyBtlcANjigKvIbntV) - [[BASE]] <br>
+[Primeiros passos Apiário](https://www.youtube.com/watch?v=gpqsQ_MUErI&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=3) - [[BASE]] <br>
