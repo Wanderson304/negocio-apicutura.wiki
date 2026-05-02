@@ -1,5 +1,7 @@
 **Materiais e Insumos**
 
+Obs. sempre fazer uma boa cotação.
+
 [Caixa de Abelha](https://www.mezzaliramix.com.br) <br>
 [Fumegador](https://www.mezzaliramix.com.br/fumegadores) <br>
 
