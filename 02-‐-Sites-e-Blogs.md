@@ -1,6 +1,8 @@
 **Sites e Blogs**
 
 [Juliano Abelha](https://www.youtube.com/@JulianoAbelha/featured) <br>
+[TNA Nunes](https://www.youtube.com/@TnANunes) <br>
+
 [Infobeebr](https://www.infobeebr.com.br/) - Jornal e tecnologia para apicultura <br>
 [Fortmel](https://www.fortmel.com.br/compro-mel) - Compra de Mel<br>
 [Mel.com](https://mel.com.br/) - Venda de mel e portal do mel <br>
