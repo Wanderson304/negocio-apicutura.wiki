@@ -5,3 +5,4 @@
 [Fortmel](https://www.fortmel.com.br/compro-mel) - Compra de Mel<br>
 [Mel.com](https://mel.com.br/) - Venda de mel e portal do mel <br>
 [Melbras](melbras.com.br) - comprador direto <br>
+[TC Abelhas do sul](https://www.youtube.com/@TCAbelhasdosul) <br>
