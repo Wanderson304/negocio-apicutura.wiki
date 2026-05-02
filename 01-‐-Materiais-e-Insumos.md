@@ -8,7 +8,7 @@ Obs. sempre fazer uma boa cotação.
 **EPI**
 
 [Como Ingressar Na Apicultura - EPI](https://www.youtube.com/watch?v=WHxMWgAf3_Y&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ) <br>
-
+[Macacão P/ Apicultura De Micro Fibra Ventilado Com Mascara 01-20MF - Amarelo](https://www.mezzaliramix.com.br/produto/54927946109.html) <br>
 
 **Sites e Blogs**
 
