@@ -4,3 +4,7 @@
 [Curso Básico de Apicultura - Modulo 2](https://www.youtube.com/watch?v=SUdZCP3MwAA&list=PLBMnWFeYLZK63p4VyrgWjNlQ_o0ksQNdK) <br>
 [Formação Manejo Produtivo na Apicultura](https://ead.senar.org.br/senar-play/trilhas/apicultura) <br>
 [Formação Meliponicultura](https://ead.senar.org.br/senar-play/trilhas/meliponicultura) <br>
+
+**Outros**
+
+[TUDO QUE VOCÊ PRECISA SABER PARA GANHAR DINHEIRO COM ABELHAS💰](https://www.youtube.com/watch?v=8k0mu88v5FY&t=728s) <br>
