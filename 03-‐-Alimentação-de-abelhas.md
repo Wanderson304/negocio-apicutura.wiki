@@ -2,4 +2,4 @@
 
 [Alimentação de abelhas](https://www.youtube.com/watch?v=SUdZCP3MwAA&list=PLBMnWFeYLZK63p4VyrgWjNlQ_o0ksQNdK) - Em 08:30 <br>
 [Cera Alveolada Pura Padrão Langstroth Para Melgueira - 1Kg](https://www.youtube.com/watch?v=Xhl_lFGyWQA&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=11) <br>
-[Preparo de alimentação artificial](https://www.youtube.com/watch?v=-En1H1Zalfg&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=12) - [[BASE]] <br>
+[Preparo de alimentação artificial - (Charope)](https://www.youtube.com/watch?v=-En1H1Zalfg&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=12) - [[BASE]] <br>
