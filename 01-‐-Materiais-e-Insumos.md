@@ -6,7 +6,7 @@ Obs. sempre fazer uma boa cotação.
 
 [Caixa de Abelha](https://www.mezzaliramix.com.br) <br>
 [Fumegador](https://www.mezzaliramix.com.br/fumegadores) <br>
-[Centrífuga Extratora Manual de Mel 12 Quadros – Inox 304](https://www.mezzaliramix.com.br/centrfuga-extratora-manual-de-mel-12-quadros-inox-304) <br>
+[Centrífuga Extratora de Mel 28/8 Quadros Manual – Inox 304](https://www.mezzaliramix.com.br/centrfuga-extratora-de-mel-288-quadros-manual-inox-304) <br>
 
 **EPI**
 
