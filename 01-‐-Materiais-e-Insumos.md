@@ -9,6 +9,7 @@ Obs. sempre fazer uma boa cotação.
 [Balde Decantador De Mel Alça Metálica Com Tampa Plástica - 20 Litros](https://www.mezzaliramix.com.br/produto/balde-decantador-de-mel-alca-metalica-com-tampa-plastica-20-litros.html) <br>
 [Balde de Plástico 20 Litros com Tampa Lacre e Alça Metálica](https://www.mezzaliramix.com.br/balde-de-plastico-20-litros-alca-metalica-com-tampa-plastica) <br>
 [Peneira de Inox para Mel com 03 Alças - Malha 120 Mesh](https://www.youtube.com/watch?v=d7aKbMz3fwY&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=30) <br>
+[Mesa Desoperculadora 25 Quadros Com Aba Peneira Inox Mel](https://www.mercadolivre.com.br/mesa-desoperculadora-25-quadros-com-aba-peneira-inox-mel/up/MLBU3708655171#polycard_client=recommendations_vpp-v2p-pom&reco_backend=ranker_retrieval_system_vpp_v2p&reco_model=ranker_entity_v2_retrieval_system_vpp_v2p&reco_client=vpp-v2p-pom&reco_item_pos=1&reco_backend_type=low_level&reco_id=f147991a-bb8b-44e1-93d7-7eda788aec85&wid=MLB6143763302&sid=recos) <br>
 [Centrífuga Extratora Manual de Mel 12 Quadros – Inox 304](https://www.mezzaliramix.com.br/centrfuga-extratora-manual-de-mel-12-quadros-inox-304) <br>
 [Centrífuga Extratora de Mel 28/8 Quadros Manual – Inox 304](https://www.mezzaliramix.com.br/centrfuga-extratora-de-mel-288-quadros-manual-inox-304) <br>
 
