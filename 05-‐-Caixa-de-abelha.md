@@ -5,6 +5,10 @@
 [Como fazer caixa para abelha apis."detalhe muito importante"](https://www.youtube.com/watch?v=X8nX92bhw6g) <br>
 [Colocar Arame em Quadros](https://www.youtube.com/watch?v=U7y2hJV7JLs&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=4) - [[BASE]] <br>
 
+**Caixa Isca**
+
+
+
 **Outros**
 
 [Tampa Tela De Madeira Com Escape Invertido Para Colmeia](https://www.mezzaliramix.com.br/tampa-tela-de-pinus-com-escape-invertido-para-colmeia-de-10-quadros?utm_source=Site&utm_medium=GoogleMerchant&utm_campaign=GoogleMerchant&utm_source=google-shopping&utm_medium=cpc&utm_campaign=ga-pmax&gad_source=1&gad_campaignid=17347985951&gbraid=0AAAAADfeFW1R4ixObwOe2of9RlH97R2Hg&gclid=CjwKCAjw5NvPBhAoEiwA_2egfsbJphTgH42shXZrVl3mxwJNWXN0rz2WYvTu6s6-UqXM5iLOyyQ-khoCNDYQAvD_BwE) <br>
