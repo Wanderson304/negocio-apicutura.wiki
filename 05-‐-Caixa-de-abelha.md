@@ -12,3 +12,4 @@
 **Outros**
 
 [Tampa Tela De Madeira Com Escape Invertido Para Colmeia](https://www.mezzaliramix.com.br/tampa-tela-de-pinus-com-escape-invertido-para-colmeia-de-10-quadros?utm_source=Site&utm_medium=GoogleMerchant&utm_campaign=GoogleMerchant&utm_source=google-shopping&utm_medium=cpc&utm_campaign=ga-pmax&gad_source=1&gad_campaignid=17347985951&gbraid=0AAAAADfeFW1R4ixObwOe2of9RlH97R2Hg&gclid=CjwKCAjw5NvPBhAoEiwA_2egfsbJphTgH42shXZrVl3mxwJNWXN0rz2WYvTu6s6-UqXM5iLOyyQ-khoCNDYQAvD_BwE) <br>
+[10 Quadros de Ninho Montado e Aramado – Padrão Langstroth](https://www.mezzaliramix.com.br/quadro-de-ninho-montado-e-aramado-padrao-langstroth-apicultura-10-un) <br>
