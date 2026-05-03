@@ -7,9 +7,10 @@
 
 **Capitura de abelhas**
 
-[Caixa isca e capitura de abelha - Parte 1 - Capitura](https://www.youtube.com/watch?v=1AusrFoBr_I&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=8) - [[BASE]] <br>
-[Caixa isca e capitura de abelha - Parte 2 - Capitura](https://www.youtube.com/watch?v=X96DNbmDJhQ&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=9) - [[BASE]] <br>
-[Caixa isca e capitura de abelha - Parte 3 - Transporte para Apieiro](https://www.youtube.com/watch?v=_W87Np8_SRA&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=10) <br>
+[Capitura de abelha - Parte 1 - Capitura](https://www.youtube.com/watch?v=1AusrFoBr_I&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=8) - [[BASE]] <br>
+[Capitura de abelha - Parte 2 - Capitura](https://www.youtube.com/watch?v=X96DNbmDJhQ&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=9) - [[BASE]] <br>
+[Capitura de abelha - Parte 3 - Transporte para Apieiro](https://www.youtube.com/watch?v=_W87Np8_SRA&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=10) <br>
+[Capitura de abelha - Parte 3 - Revisão da comeia](https://www.youtube.com/watch?v=Xhl_lFGyWQA&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=11) <br>
 
 **Outros**
 
