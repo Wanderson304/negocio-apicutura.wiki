@@ -8,8 +8,8 @@
 [Processo De Confecção Da Cera Alveolada](https://www.youtube.com/watch?v=UXnjWlD5--s) - [[BASE]] <br>
 [Como fazer Lamina de cerra para Melgueira](https://www.youtube.com/watch?v=ezvmkLJ_qw0) <br>
 [Como Fazer Cera Alveolada, Passo a Passo](https://www.youtube.com/watch?v=UWRcpYuunsc) <br>
-[COMO CORTAR E COLAR A CERA DE ABELHAS E APROVEITAR MELHOR NA HORA DO MANEJO E PRODUÇÃO](https://www.youtube.com/watch?v=TgpvEwPZM2o) <br>
 [Curso produção de cera Alveolada](https://www.youtube.com/watch?v=3YlyoWg9HHc&list=PLvqmozObJzDnfJqlQLOz3FJRAoqP8JhAi) <br>
+[COMO CORTAR E COLAR A CERA DE ABELHAS E APROVEITAR MELHOR NA HORA DO MANEJO E PRODUÇÃO](https://www.youtube.com/watch?v=TgpvEwPZM2o) <br>
 
 **Outros**
 
