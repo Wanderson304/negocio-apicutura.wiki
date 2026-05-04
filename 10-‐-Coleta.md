@@ -4,6 +4,7 @@
 [Coleta de mel - Parte 2](https://www.youtube.com/watch?v=_N7zC88TBKs&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=29) <br>
 [Coleta de mel - Parte 3](https://www.youtube.com/watch?v=d7aKbMz3fwY&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=30) <br>
 [Série coleta de mel](https://www.youtube.com/watch?v=-LUje6yYHWc&list=PLfvnMmActJW68G1gkKMboWHuRx4VUyqpU) <br>
+[MINHA 1ª COLHEITA DE MEL. COMO EXTRAIR O MEL DO FAVO COM QUALIDADE E HIGIENE?](https://www.youtube.com/watch?v=b5Ms1-AM_mw) - [[BASE]] 
 
 **Outros**
 
