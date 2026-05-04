@@ -11,3 +11,4 @@
 [MATERIAL que PRECISA para INICIAR na apicultura/ criação de abelha 🐝](https://www.youtube.com/watch?v=ObKUMkC4JZs) <br>
 [Como Produzir Enxames Em Núcleos](https://www.youtube.com/watch?v=gU7IxUESV0A&list=PLfvnMmActJW6gyGCyBtlcANjigKvIbntV) - [[BASE]] <br>
 [Primeiros passos Apiário](https://www.youtube.com/watch?v=gpqsQ_MUErI&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=3) - [[BASE]] <br>
+[Da para Lucrar na Apicultara Com 30 Caixas de Abelhas?](https://www.youtube.com/watch?v=AkT430V10tk) <br>
