@@ -6,13 +6,14 @@
 [Resgate de abelha aperoba - 2](https://www.youtube.com/watch?v=BKFUrgn_DUU&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=6) <br>
 [Como Produzir Enxames em Núcleos](https://www.youtube.com/playlist?list=PLfvnMmActJW6gyGCyBtlcANjigKvIbntV) <br>
 
-**Capitura de abelhas**
+**Abelha Rainha**
 
 [Capitura de abelha - Parte 1 - Capitura](https://www.youtube.com/watch?v=1AusrFoBr_I&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=8) - [[BASE]] <br>
 [Capitura de abelha - Parte 2 - Capitura](https://www.youtube.com/watch?v=X96DNbmDJhQ&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=9) - [[BASE]] <br>
 [Capitura de abelha - Parte 3 - Transporte para Apieiro](https://www.youtube.com/watch?v=_W87Np8_SRA&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=10) <br>
 [Capitura de abelha - Parte 3 - 1º Revisão da comeia](https://www.youtube.com/watch?v=Xhl_lFGyWQA&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=11) <br>
 [Capitura de abelha - Parte 4 - 2º Revisão da comeia](https://www.youtube.com/watch?v=Xhl_lFGyWQA&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=11) <br>
+[Rodução deAbelhas Rainhas](https://geneticaapicola.com.br/) <br>
 
 **Recuperação de Enxames**
 
