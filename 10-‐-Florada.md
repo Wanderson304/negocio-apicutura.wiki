@@ -9,5 +9,4 @@ Associado a [Alimentação de abelhas](https://github.com/Wanderson304/negocio-a
 **Plantas**
 
 [7 DAS MELHORES PLANTAS E FLORES PARA ABELHAS I PASTO APÍCOLA E PASTO MELIPONÍCOLA](https://www.youtube.com/watch?v=vBNiL33vloA) <br>
-[CRIE UM JARDIM PARA ATRAIR ABELHAS NATIVAS](https://www.youtube.com/watch?v=JRpaUY4DvYU) <br>
 [10 MELHORES Plantas de FLORICULTURA que alimentam as ABELHAS](https://www.youtube.com/watch?v=MJ-OCQUSn0s) <br>
