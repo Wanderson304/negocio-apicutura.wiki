@@ -12,6 +12,8 @@
 
 **Caixa sobreninho**
 
+Obs. Para coletar e usar como sobremelgueira
+
 [Sobreninho Langstrooth](https://www.madervalia.com.br/caixas-de-abelha/ninho-padrao-langstrooth-com-quadros) <br>
 
 **Caixa melgueira**
