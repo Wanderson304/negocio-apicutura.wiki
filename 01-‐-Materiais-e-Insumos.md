@@ -31,5 +31,5 @@ Obs. sempre fazer uma boa cotação.
 
 [Mezzaliramix](https://www.mezzaliramix.com.br/) - Material para apicultura <br>
 [Morada das abelhas](https://www.moradadasabelhas.com.br/) - Material para apicultura <br>
-[Madervalia](https://www.madervalia.com.br) - Caixas para apicultura <br>
+[Madervalia](https://www.madervalia.com.br) - Caixas para apicultura - [[BASE]] <br>
 [SR apicultura](https://srapicultura.com.br/) <br>
