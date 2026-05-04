@@ -6,9 +6,9 @@
 [Como Derreter ( limpar ) Cera Velha de Abelhas Apis!](https://www.youtube.com/watch?v=tLaaaf3xt9o) <br>
 
 [Processo De Confecção Da Cera Alveolada](https://www.youtube.com/watch?v=UXnjWlD5--s) - [[BASE]] <br>
-[Curso produção de cera Alveolada](https://www.youtube.com/watch?v=3YlyoWg9HHc&list=PLvqmozObJzDnfJqlQLOz3FJRAoqP8JhAi) <br>
 [Como fazer Lamina de cerra para Melgueira](https://www.youtube.com/watch?v=ezvmkLJ_qw0) <br>
 [Como Fazer Cera Alveolada, Passo a Passo](https://www.youtube.com/watch?v=UWRcpYuunsc) <br>
+[Curso produção de cera Alveolada](https://www.youtube.com/watch?v=3YlyoWg9HHc&list=PLvqmozObJzDnfJqlQLOz3FJRAoqP8JhAi) <br>
 
 **Outros**
 
