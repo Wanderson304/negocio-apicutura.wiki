@@ -13,6 +13,10 @@
 [Capitura de abelha - Parte 3 - 1º Revisão da comeia](https://www.youtube.com/watch?v=Xhl_lFGyWQA&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=11) <br>
 [Capitura de abelha - Parte 4 - 2º Revisão da comeia](https://www.youtube.com/watch?v=Xhl_lFGyWQA&list=PLfvnMmActJW7ePCM4HOp5eSg1IQfjrEgQ&index=11) <br>
 
+**Recuperação de Enxames**
+
+[Recuperação de Enxames APIS](https://www.youtube.com/playlist?list=PLfvnMmActJW74ICKSIRF41tlZLqswX7d4) <br>
+
 **Outros**
 
 [Atrativo Para Abelhas Sem Ferrão - 100ml](https://www.mezzaliramix.com.br/atrativo-misto-para-abelhas-sem-ferrao-100ml) <br>
