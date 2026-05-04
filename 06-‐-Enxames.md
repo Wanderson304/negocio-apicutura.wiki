@@ -18,6 +18,10 @@
 
 [Recuperação de Enxames APIS](https://www.youtube.com/playlist?list=PLfvnMmActJW74ICKSIRF41tlZLqswX7d4) <br>
 
+**Troca de favor**
+
+[Troca de Favos Velhos Por Cera alveolada](https://www.youtube.com/playlist?list=PLfvnMmActJW6AeHj9f8-d7fBTh2EGR9Ke) <br>
+
 **Outros**
 
 [Atrativo Para Abelhas Sem Ferrão - 100ml](https://www.mezzaliramix.com.br/atrativo-misto-para-abelhas-sem-ferrao-100ml) <br>
