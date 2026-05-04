@@ -6,6 +6,10 @@
 [Formação Meliponicultura](https://ead.senar.org.br/senar-play/trilhas/meliponicultura) <br>
 [Curso Premium de Apicultura](https://lp.escoladaapicultura.com.br/inscricoes-abertas/?utm_source=Direto&utm_medium=Organico&utm_campaign=Direto&utm_content=Home&utm_term=&sck=80cbe694-449b-4c3f-8227-afc0ff0d332d%7Cfb.2.1777879906079.657001436471165577%7C%7C80cbe694-449b-4c3f-8227-afc0ff0d332d%7Cfb.2.1777879888553.64499702221318007.AQYAAQIB%7C&_gl=1*2kyr1t*_gcl_au*Mjk0MTc0MTczLjE3Nzc4Nzk4ODg.*_ga*MTIzMjQwODMxOC4xNzc3ODc5ODg5*_ga_DWPCKCW6P3*czE3Nzc4Nzk4ODgkbzEkZzEkdDE3Nzc4Nzk5NDIkajYkbDAkaDQ5NTcxMzQ0) <br>
 
+**Séries**
+
+[Prática no Apiário - Escola de Apicutura](https://www.youtube.com/watch?v=RxxJdpwf2zQ&list=PLIpldfLCziY-4D37YAaoDDqFzIIiNTWJF) <br>
+
 **Outros**
 
 [TUDO QUE VOCÊ PRECISA SABER PARA GANHAR DINHEIRO COM ABELHAS💰](https://www.youtube.com/watch?v=8k0mu88v5FY&t=728s) <br>
