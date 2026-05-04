@@ -9,3 +9,9 @@
 
 [Cavaletes Para Colmeias](https://www.youtube.com/watch?v=cU5jXum5HXc) <br>
 
+**Armazenamento e cuidado com Melgueira**
+
+Obs.para armazenar é preciso realizar a higienização. 
+
+????
+
