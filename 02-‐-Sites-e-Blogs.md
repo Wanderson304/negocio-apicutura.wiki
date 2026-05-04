@@ -2,7 +2,7 @@
 
 [Juliano Abelha](https://www.youtube.com/@JulianoAbelha/featured) <br>
 [TNA Nunes](https://www.youtube.com/@TnANunes) <br>
-[Escola de Apicultura - EDA](https://www.youtube.com/@escoladeapicultura) - [[BASE]] <br>
+[Escola de Apicultura - EDA](https://www.youtube.com/@escoladeapicultura) - Escola de Canal no Youtube <br>
 
 [Infobeebr](https://www.infobeebr.com.br/) - Jornal e tecnologia para apicultura <br>
 [Fortmel](https://www.fortmel.com.br/compro-mel) - Compra de Mel<br>
