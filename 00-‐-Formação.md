@@ -9,6 +9,7 @@
 **Séries**
 
 [Prática no Apiário - Escola de Apicutura](https://www.youtube.com/watch?v=RxxJdpwf2zQ&list=PLIpldfLCziY-4D37YAaoDDqFzIIiNTWJF) <br>
+[Conversa sobre apicultura - Escola de Apicutura](https://www.youtube.com/watch?v=oKjji2LRyIE&list=PLIpldfLCziY_FeBUeWcM4lLHKwJ6xUkYr&index=1) <br>
 
 **Outros**
 
